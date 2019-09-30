@@ -1,3 +1,4 @@
+```
 #  設定を再読み込みm
 # bind C-r source-file ~/.tmux.conf \; display "~/.tmux.conf is reload!"
 #
@@ -71,3 +72,4 @@ bind-key -T copy-mode-vi y send-keys -X copy-pipe-and-cancel "pbcopy"
 bind-key -T copy-mode-vi MouseDragEnd1Pane send-keys -X copy-pipe-and-cancel "pbcopy"
 bind-key -T copy-mode-vi Enter send-keys -X copy-pipe-and-cancel "pbcopy"
 
+```
