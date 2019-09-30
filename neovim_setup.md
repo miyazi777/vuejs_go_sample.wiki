@@ -1,5 +1,3 @@
-```
-
 
 pyenv virtualenv 2.7.16 py2neovim
 pyenv virtualenv 3.7.4 py3neovim
@@ -81,4 +79,3 @@ let g:node_host_prog = '/Users/takeshimiyajima/.nodenv/versions/12.8.0/bin/neovi
 # 参考
 https://yu8mada.com/2018/08/03/how-to-install-neovim-on-macos-using-homebrew-and-set-it-up-to-make-it-able-to-be-used/#content-4-3-2-1
 
-```
